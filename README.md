@@ -371,6 +371,10 @@ Add your own public repos (or another developer's) as `skill-clone` entries in
 
 ---
 
+**Did this help you?** Tell me what worked and what did not: [open an issue](https://github.com/CSalcedoDataBI/agentic-board/issues/new/choose) or [start a discussion](https://github.com/CSalcedoDataBI/agentic-board/discussions). Spanish is welcome too.
+
+---
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
